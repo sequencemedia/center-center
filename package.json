@@ -30,8 +30,8 @@
     "debug": "^4.4.3"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.18",
-    "@sequencemedia/eslint-config-typescript": "0.2.38",
+    "@sequencemedia/eslint-config-standard": "0.4.19",
+    "@sequencemedia/eslint-config-typescript": "0.2.39",
     "@sequencemedia/process": "^0.0.100",
     "@types/chai": "^5.2.3",
     "@types/debug": "^4.1.13",
