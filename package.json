@@ -1,6 +1,6 @@
 {
   "name": "center-center",
-  "version": "0.1.226",
+  "version": "0.1.227",
   "description": "Position an element at the center center of a container",
   "main": "./src/index.mjs",
   "type": "module",
